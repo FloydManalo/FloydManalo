@@ -64,6 +64,9 @@ I'm a Computer Science student who enjoys exploring opportunities to grow beyond
 - **DICT SPARK Training: Data Analytics and Visualization**
   - November 23 – December 7, 2026
   - Workshops, 8:00 AM – 5:00 PM
+ 
+- **DOST THESISKO: 𝐀 𝐒𝐓𝐀𝐑𝐓 𝐒𝐜𝐡𝐨𝐥𝐚𝐫’𝐬 𝐆𝐮𝐢𝐝𝐞 𝐭𝐨 𝐓𝐡𝐞𝐬𝐢𝐬 𝐖𝐫𝐢𝐭𝐢𝐧𝐠**
+  - November 30, 2026
 
 ## Streak and Activity
 ---
