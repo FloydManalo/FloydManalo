@@ -67,6 +67,7 @@ I'm a Computer Science student who enjoys exploring opportunities to grow beyond
  
 - **DOST THESISKO: 𝐀 𝐒𝐓𝐀𝐑𝐓 𝐒𝐜𝐡𝐨𝐥𝐚𝐫’𝐬 𝐆𝐮𝐢𝐝𝐞 𝐭𝐨 𝐓𝐡𝐞𝐬𝐢𝐬 𝐖𝐫𝐢𝐭𝐢𝐧𝐠**
   - November 30, 2026
+  - Online Workshop
 
 ## Streak and Activity
 ---
