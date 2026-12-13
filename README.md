@@ -46,29 +46,6 @@ I'm a Computer Science student who enjoys exploring opportunities to grow beyond
 | **VogGuard PH** | Early-warning prototype for volcanic smog (vog) from Taal, built with Python | In progress |
 | **LAMBING** | Static website built with HTML, CSS, and JavaScript, featuring a chatbot powered by our backend | Completed |
 
-## Achievements and Training
----
-
-- **PhilSA Space Business Innovation Camp (SBIC) 2026**
-  - September 9 – October 28, 2026
-  - Weekly workshops every Wednesday
-
-- **Globe Pitching 101**
-  - November 5, 2026
-  - Online workshop
-
-- **PyTorch Fundamentals Series**
-  - November 7, 2026
-  - Getting Started with PyTorch and The PyTorch Workflow
-
-- **DICT SPARK Training: Data Analytics and Visualization**
-  - November 23 – December 7, 2026
-  - Workshops, 8:00 AM – 5:00 PM
- 
-- **DOST THESISKO: 𝐀 𝐒𝐓𝐀𝐑𝐓 𝐒𝐜𝐡𝐨𝐥𝐚𝐫’𝐬 𝐆𝐮𝐢𝐝𝐞 𝐭𝐨 𝐓𝐡𝐞𝐬𝐢𝐬 𝐖𝐫𝐢𝐭𝐢𝐧𝐠**
-  - November 30, 2026
-  - Online Workshop
-
 ## Streak and Activity
 ---
 
