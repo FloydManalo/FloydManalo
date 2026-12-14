@@ -12,7 +12,7 @@ First-year Computer Science student at Batangas State University – TNEU, Alang
 ![studying](https://img.shields.io/badge/studying-Computer_Science-3178C6)
 ![interested in](https://img.shields.io/badge/interested_in-Geospatial_%26_Satellite_Data-2ea44f)
 ![learning](https://img.shields.io/badge/learning-Machine_Learning%2C_PyTorch-EE4C2C)
-
+</div>
 ## Tech Stack
 ---
 
