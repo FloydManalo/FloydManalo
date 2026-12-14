@@ -13,13 +13,6 @@ First-year Computer Science student at Batangas State University – TNEU, Alang
 ![interested in](https://img.shields.io/badge/interested_in-Geospatial_%26_Satellite_Data-2ea44f)
 ![learning](https://img.shields.io/badge/learning-Machine_Learning%2C_PyTorch-EE4C2C)
 
-</div>
-
-## About Me
----
-
-I'm a Computer Science student who enjoys exploring opportunities to grow beyond the classroom. I develop my skills through workshops and hands-on activities, explore new technologies through webinars, and connect with fellow learners and professionals through networking events and tech communities. I'm always looking for opportunities to learn, collaborate, and apply what I discover to meaningful projects.
-
 ## Tech Stack
 ---
 
@@ -37,14 +30,6 @@ I'm a Computer Science student who enjoys exploring opportunities to grow beyond
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-## Projects
----
-
-| Project | Description | Status |
-|---------|-------------|--------|
-| **VogGuard PH** | Early-warning prototype for volcanic smog (vog) from Taal, built with Python | In progress |
-| **LAMBING** | Static website built with HTML, CSS, and JavaScript, featuring a chatbot powered by our backend | Completed |
 
 ## Streak and Activity
 ---
