@@ -12,9 +12,10 @@ First-year Computer Science student at Batangas State University – TNEU, Alang
 ![studying](https://img.shields.io/badge/studying-Computer_Science-3178C6)
 ![interested in](https://img.shields.io/badge/interested_in-Geospatial_%26_Satellite_Data-2ea44f)
 ![learning](https://img.shields.io/badge/learning-Machine_Learning%2C_PyTorch-EE4C2C)
+
 </div>
+
 ## Tech Stack
----
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square)
@@ -32,7 +33,6 @@ First-year Computer Science student at Batangas State University – TNEU, Alang
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ## Streak and Activity
----
 
 <div align="center">
 
